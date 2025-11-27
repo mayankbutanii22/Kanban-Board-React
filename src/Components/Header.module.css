@@ -1,0 +1,46 @@
+.header {
+  width: 100%;
+  padding: 20px 30px;
+  background: #0a0f1f;
+  border-bottom: 1px solid #334155;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* -------------------- TABLET -------------------- */
+
+@media (max-width: 768px) {
+  .header {
+    padding: 15px 20px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}
+
+/* -------------------- MOBILE -------------------- */
+
+@media (max-width: 480px) {
+  .header {
+    padding: 12px 15px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}
+

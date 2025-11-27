@@ -1,0 +1,104 @@
+.column {
+  display: flex;
+  flex-direction: column;
+  background: #1a2234;
+  border-radius: 14px;
+  padding: 15px;
+  height: 92%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.header h3 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.controls button {
+  margin-left: 6px;
+  background: #0ea5e9;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.2s ease;
+}
+
+.controls button:hover {
+  background: #38bdf8;
+}
+
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+
+
+
+/* ----------------- Tablet Fix (Fully Working) ----------------- */
+@media (max-width: 768px) {
+
+  .header {
+    display: grid !important;
+    grid-template-columns: 1fr !important;  /* All items full-width */
+    grid-auto-rows: auto;
+    gap: 12px !important;
+    width: 100%;
+    align-items: flex-start !important;
+  }
+
+  .header h3,
+  .header h1,
+  .header .title {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .controls {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: 1fr !important; /* Buttons full-width */
+    gap: 10px;
+  }
+
+  .controls button {
+    width: 100% !important;
+  }
+}
+
+
+
+
+
+/* ----------------- Mobile ----------------- */
+
+@media (max-width: 480px) {
+
+
+  .column .header {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+  }
+
+  .column .header h3 {
+    font-size: 16px;
+  }
+
+  .column .controls button {
+    width: 100%;
+    margin-top: 10px;
+  }
+}
+
+
+
